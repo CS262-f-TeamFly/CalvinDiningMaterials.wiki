@@ -13,5 +13,5 @@
 ![UI diagram](https://github.com/CS262-f-TeamFly/Client/blob/master/materials/UI%20v2.jpg)
 
 
-### Domain Model (will be changed)
-![Domain Model](https://github.com/CS262-f-TeamFly/Client/blob/master/materials/CS262%20Class%20Model.png)
+### Domain Model
+![Domain Model](https://github.com/CS262-f-TeamFly/Client/blob/master/materials/domain_model.png)
