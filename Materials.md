@@ -2,7 +2,7 @@ UI Diagram ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/mas
 
 Domain Model ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/DomainModelV3.PNG)
 
-Deployment Diagram ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/Deployment%20Diagram.png)
+Deployment Diagram ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/Domain%20Model%20V4.png)
 
 [Supplemental Specs](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/supplemental_specifications.txt)
 
