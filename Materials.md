@@ -1,6 +1,6 @@
 UI Diagram ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/UI_v3.png)
 
-Domain Model ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/DomainModelV3.PNG)
+Domain Model ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/Domain%20Model%20V4.png)
 
 Deployment Diagram ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/Domain%20Model%20V4.png)
 
