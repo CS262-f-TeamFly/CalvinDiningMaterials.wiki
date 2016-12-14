@@ -4,9 +4,11 @@ Domain Model ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/m
 
 Deployment Diagram ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/Domain%20Model%20V4.png)
 
+![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/Schema.PNG)
+
 [Supplemental Specs](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/supplemental_specifications.txt)
 
-[Database Schema](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/Schema.PNG)
+
 
 [User Test](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/user_test.docx)
 
