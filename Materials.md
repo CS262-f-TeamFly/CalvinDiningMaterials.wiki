@@ -7,3 +7,5 @@ Deployment Diagram ![](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/
 [Supplemental Specs](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/supplemental_specifications.txt)
 
 [User Test](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/user_test.docx)
+
+[User Test Report](https://github.com/CS262-f-TeamFly/CalvinDiningMaterials/blob/master/User%20Test%20Report.docx)
